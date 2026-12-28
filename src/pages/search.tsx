@@ -152,6 +152,7 @@ export default function SearchPage() {
       <SEO
         title={query ? `Search: ${query}` : "Search Tech Vexor"}
         description="Search across all Tech Vexor services, projects, pricing plans, and industries. Find exactly what you're looking for."
+        noindex={true}
       />
       <Header />
 

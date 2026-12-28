@@ -77,19 +77,19 @@ export function TrustBadges() {
         <div className={`text-center mb-12 md:mb-16 transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-indigo-100 border border-indigo-200 mb-6">
             <Zap className="w-4 h-4 text-indigo-600" />
-            <span className="text-sm font-semibold text-indigo-600">Trusted Partners</span>
+            <span className="text-sm font-semibold text-indigo-600">Technology Stack</span>
           </div>
           
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 text-slate-900" itemProp="name">
-            Trusted by Industry Leaders
+            Modern Tools for Reliable Delivery
           </h2>
           
           <p className="text-base sm:text-lg text-slate-600 max-w-3xl mx-auto leading-relaxed mb-2" itemProp="description">
-            Partnering with global <strong>Fortune 500 companies</strong> and <strong>enterprise leaders</strong> to deliver cutting-edge AI solutions and technology services
+            We use established cloud, AI, and application platforms to build secure and scalable solutions
           </p>
           
           <p className="text-sm text-slate-500 max-w-2xl mx-auto">
-            Trusted by companies across cloud computing, fintech, e-commerce, and enterprise sectors
+            Our stack supports web products, automation, analytics, e-commerce, and managed operations
           </p>
         </div>
 
@@ -99,7 +99,7 @@ export function TrustBadges() {
           onMouseEnter={() => setPaused(true)}
           onMouseLeave={() => setPaused(false)}
           role="region"
-          aria-label="Partner companies carousel"
+          aria-label="Technology platforms carousel"
         >
           <Carousel
             setApi={setApi}
@@ -150,8 +150,8 @@ export function TrustBadges() {
 
         {/* SEO Trust Indicators */}
         <div className="sr-only">
-          <h3>Tech Vexor - Trusted by Industry Leaders</h3>
-          <p>Leading software development company providing AI solutions, cloud services, and enterprise software to Fortune 500 companies and global enterprises. Certified ISO 27001, GDPR compliant, with 500+ clients across 50+ countries.</p>
+          <h3>Tech Vexor technology stack</h3>
+          <p>Software development, AI solutions, cloud services, cybersecurity, e-commerce, analytics, and marketing technology.</p>
           <ul>
             {clients.map((client, i) => (
               <li key={i}>{client.name} - {client.tier}</li>

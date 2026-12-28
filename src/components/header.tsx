@@ -135,12 +135,12 @@ export function Header() {
                             </Link>
                           </li>
                           <li>
-                            <Link to="/services/mobile-app-developmentt" className="text-sm text-slate-600 hover:text-blue-600 transition-colors block">
+                            <Link to="/services/mobile-app-development" className="text-sm text-slate-600 hover:text-blue-600 transition-colors block">
                               Mobile App Development
                             </Link>
                           </li>
                           <li>
-                            <Link to="/services/" className="text-sm text-slate-600 hover:text-blue-600 transition-colors block">
+                            <Link to="/services/digital-marketing" className="text-sm text-slate-600 hover:text-blue-600 transition-colors block">
                               Digital Marketing
                             </Link>
                           </li>

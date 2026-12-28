@@ -24,13 +24,13 @@ const pageDefinitions: Record<string, { title: string; description: string; keyw
     title: "About Tech Vexor | AI, Web & Growth Experts",
     description:
       "Learn how Tech Vexor helps companies accelerate growth through custom software, AI automation, and digital strategy.",
-    keywords: "about tech vexo, software agency, AI consulting, web agency",
+    keywords: "about Tech Vexor, software agency, AI consulting, web agency",
   },
   "/contact": {
     title: "Contact Tech Vexor | Get a Free Consultation",
     description:
       "Reach Tech Vexor for website development, AI automation, SEO, and growth-focused digital services.",
-    keywords: "contact tech vexo, website development consultation, AI service inquiry",
+    keywords: "contact Tech Vexor, website development consultation, AI service inquiry",
   },
   "/services": {
     title: "Services | Tech Vexor",
@@ -39,10 +39,10 @@ const pageDefinitions: Record<string, { title: string; description: string; keyw
     keywords: "web development services, mobile app development, AI solutions, SEO services",
   },
   "/services/website-development": {
-    title: "Website Development Services | Tech Vexor",
+    title: "Website Development Company in Noida | Tech Vexor",
     description:
-      "Build fast, responsive, SEO-ready websites with Tech Vexor's custom website development services.",
-    keywords: "website development services, custom website design, responsive web development",
+      "Build fast, responsive, SEO-ready websites in Noida and Delhi NCR. Tech Vexor delivers custom business, e-commerce, and web application development.",
+    keywords: "website development company in Noida, website development in Noida, web development in Noida, custom website design, SEO website development",
   },
   "/services/mobile-app-development": {
     title: "Mobile App Development Services | Tech Vexor",

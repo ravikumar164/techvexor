@@ -3,6 +3,7 @@ import { usePageTitle } from "@/hooks/use-page-title";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/sections/footer";
 import { IndustryDetailSection } from "@/components/sections/industry-detail";
+import { SEO } from "@/components/seo/canonical-url";
 import { industryGroups, IndustryEntry } from "@/data/industry-catalog";
 
 // Build an index from all industry groups
@@ -28,6 +29,33 @@ export default function IndustrySlugPage() {
   if (!industry) {
     return (
       <div className="min-h-screen bg-white">
+        <SEO
+          title={(industry.metaTitle || `${industry.title} Solutions`).replace(" | Tech Vexor", "")}
+          description={industry.metaDescription || industry.longDescription || industry.description}
+          keywords={industry.keywords?.join(", ") || industry.title}
+          type="website"
+          schema={[
+            {
+              "@context": "https://schema.org",
+              "@type": "Service",
+              name: `${industry.title} Solutions`,
+              description: industry.metaDescription || industry.longDescription || industry.description,
+              provider: { "@type": "Organization", name: "Tech Vexor", url: "https://www.techvexor.com" },
+              areaServed: "Worldwide",
+            },
+            industry.faqs?.length
+              ? {
+                  "@context": "https://schema.org",
+                  "@type": "FAQPage",
+                  mainEntity: industry.faqs.map((faq) => ({
+                    "@type": "Question",
+                    name: faq.question,
+                    acceptedAnswer: { "@type": "Answer", text: faq.answer },
+                  })),
+                }
+              : null,
+          ].filter(Boolean) as Record<string, unknown>[]}
+        />
         <Header />
         <div className="container mx-auto px-4 py-20 text-center">
           <h1 className="text-3xl font-bold text-gray-900 mb-4">
