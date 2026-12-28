@@ -7,11 +7,6 @@ import { CheckCircle, MessageSquareQuote, Globe, Megaphone, Users, ArrowRight, S
 import { serviceGroups } from "@/data/services-catalog";
 import { QuoteDialog } from "@/components/quote-dialog";
 
-const heroCTAs = [
-  { label: "Talk to an Expert", href: "/contact" },
-  { label: "See Case Studies", href: "/case-studies" },
-];
-
 const benefits = [
   "Industry Expertise – Experienced professionals delivering tailored solutions.",
   "Cutting-Edge Technology – Leveraging the latest tools and trends.",
@@ -208,12 +203,12 @@ export function ServicesPage() {
       <section className="py-20 bg-slate-900 text-white">
         <div className="container mx-auto px-4">
           <h1 className="text-4xl md:text-5xl font-bold mb-6 text-center">
-            IT Consulting Services & Tech Marketing Solutions
+            IT, AI, Website Development & Digital Marketing Services
           </h1>
           <p className="text-lg text-slate-300 max-w-3xl mx-auto text-center mb-8">
-            Leading IT consulting agency delivering comprehensive technology consulting services, 
-            marketing technology solutions, cloud computing, AI/ML, and digital transformation. 
-            Expert tech consulting for small businesses and enterprises with proven ROI.
+            Tech Vexor provides practical technology and growth services for startups,
+            small businesses, enterprises, and specialized industries. Choose a service
+            below for scope, deliverables, FAQs, and a direct consultation route.
           </p>
           <div className="flex items-center justify-center gap-3">
             <GradientButton asChild size="lg">
@@ -426,6 +421,39 @@ export function ServicesPage() {
                   <p className="text-slate-600">{benefit}</p>
                 </div>
               </Card>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="py-20 bg-white">
+        <div className="container mx-auto px-4">
+          <h2 className="text-3xl font-bold text-center mb-10">Common Service Questions</h2>
+          <div className="mx-auto max-w-4xl divide-y divide-slate-200 rounded-2xl border border-slate-200 bg-slate-50 px-6">
+            {[
+              {
+                question: "What services does Tech Vexor provide?",
+                answer: "We provide website and software development, AI and automation, cloud infrastructure, cybersecurity, IT consulting, SEO, digital marketing, and lead generation.",
+              },
+              {
+                question: "Which industries does Tech Vexor support?",
+                answer: "We support manufacturing and beverage production, finance and credit unions, healthcare, retail, education, logistics, real estate, and other service-led businesses.",
+              },
+              {
+                question: "How do I request a proposal?",
+                answer: "Share your goals and requirements through the contact page or call +91 78958 49990. We review the scope, recommend a plan, and provide a timeline and quote.",
+              },
+              {
+                question: "Can services be combined?",
+                answer: "Yes. A typical engagement can combine a responsive website, SEO, analytics, AI automation, cloud hosting, and managed marketing or IT support.",
+              },
+            ].map((faq) => (
+              <details key={faq.question} className="group py-5">
+                <summary className="cursor-pointer list-none font-semibold text-slate-900">
+                  {faq.question}
+                </summary>
+                <p className="mt-3 leading-7 text-slate-600">{faq.answer}</p>
+              </details>
             ))}
           </div>
         </div>
